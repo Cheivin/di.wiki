@@ -27,13 +27,13 @@
 
 * 下载并安装DI：
 
-```
+```bash
 go get -u github.com/cheivin/di
 ```
 
 * 将DI引入代码中
 
-```
+```go
 import "github.com/cheivin/di"
 ```
 
@@ -41,7 +41,7 @@ import "github.com/cheivin/di"
 
 接下来，假设你有`Service`、`Dao`两个类，且`Service`依赖`Dao`
 
-```
+```go
 // definition.go
 package main
 
@@ -61,7 +61,7 @@ func (s Service) GetPrefix() string {
 
 在项目中配置并使用
 
-```
+```go
 // main.go
 package main
 
@@ -98,7 +98,7 @@ func main() {
 
 如需要使用`context`控制容器退出，则请使用 `Serve` 。以监听终端信号为例，修改后如下：
 
-```
+```go
 // main.go
 package main
 
@@ -128,5 +128,4 @@ func main() {
 	di.Serve(ctx)
 }
 ```
-
 
