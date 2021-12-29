@@ -1,6 +1,10 @@
----
-description: DI是一个简易版本的Go依赖注入实现。
----
+## 概述
+
+`DI`是一个简易版本的Go依赖注入实现。
+
+[文档地址](https://cheivin.gitbook.io/di/)
+
+
 
 ## 特性
 
@@ -125,34 +129,10 @@ func main() {
 }
 ```
 
-### 其他说明
-
-* 使用包名di调用方法实际上是使用的全局容器实例。
-* 可以使用`di.New()`手动创建多个容器。
 
 
+## 特别鸣谢
 
-## bean
+[![JetBrains](https://raw.githubusercontent.com/kainonly/ngx-bit/main/resource/jetbrains.svg)](https://www.jetbrains.com/?from=cheivin)
 
-* [注册实例](bean/registerbean.md)
-* [注册结构体](bean/providebean.md)
-* [获取bean](bean/getbean.md)
-* [手动实例化](bean/instance.md)
-* [生命周期](bean/lifecycle.md)
-
-## 标签 <a href="#tag" id="tag"></a>
-
-* [aware](tag/aware.md)
-* [value](tag/value.md)
-
-## 配置项管理器 <a href="#valuestore" id="valuestore"></a>
-
-* [接口定义](valuestore/definition.md)
-* [内置管理器van](valuestore/van.md)
-
-## 其他 <a href="#others" id="others"></a>
-
-* [UnsafeMode不安全模式](others/unsafemode.md)
-* [beanName生成策略](others/beanname-generate-rule.md)
-* [注入匿名字段](others/wire-anonymous-field.md)
-* [日志打印](others/log.md)
+感谢 [JetBrains](https://www.jetbrains.com/?from=cheivin) 提供的开源开发许可证。
